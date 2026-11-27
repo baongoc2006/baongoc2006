@@ -1,5 +1,4 @@
-::: {align="center"}
-# Hi, I'm Bao Ngoc Vo Nguyen
+::: {align="center"}# Hi, I'm Bao Ngoc Vo Nguyen
 
 **Computer Science Student · Aspiring AI Researcher**
 
